@@ -1,0 +1,172 @@
+# 📊 HR Data Analytics – YuvaIntern Internship
+
+## 🚀 Project Overview
+
+This project focuses on collecting, cleaning, validating, and analysing employee workforce data as part of the **YuvaIntern HR Data Analytics Internship**.
+
+The objective is to improve HR data quality and use statistical techniques to identify meaningful insights from employee data.
+
+---
+
+## 📁 Dataset Overview
+
+- 👥 **Employee Records:** 2,000
+- 📊 **Analysis Columns:** 15
+- 🏢 **Domain:** Human Resources
+- 🛠️ **Tool Used:** Microsoft Excel
+
+### 📌 Key Dataset Fields
+- Employee ID
+- Age and Gender
+- Department and Job Role
+- Education
+- Joining Date
+- Monthly Salary
+- Performance Rating
+- Job Satisfaction
+- Work Experience
+- Overtime
+- Attrition
+- Monthly Absences
+- Annual Training Hours
+
+---
+
+# 📅 Week 1 – HR Data Collection & Preparation
+
+## 🧹 Data Cleaning Activities
+
+- Checked the dataset for missing values.
+- Standardized inconsistent text values in Gender, Department, Overtime, and Attrition.
+- Used Excel functions such as `TRIM()`, `UPPER()`, `LOWER()`, and `PROPER()`.
+- Checked duplicate Employee IDs and duplicate records.
+- Validated data categories and consistency.
+- Documented data cleaning activities and methods.
+
+## 📈 Data Quality Results
+
+| Quality Check | Result |
+|---|---:|
+| Employee Records | 2,000 |
+| Analysis Columns | 15 |
+| Missing Joining Dates | 10 |
+| Missing Job Satisfaction Values | 16 |
+| Duplicate Employee IDs | 0 |
+| Duplicate Full Records | 0 |
+
+💡 Missing values were retained rather than filled with assumptions.
+
+## 📦 Week 1 Deliverables
+
+1. Cleaned HR Employee Workforce Dataset (`.xlsx`)
+2. Week 1 Data Preparation Report (`.docx`)
+3. Excel Cleaning Documentation
+
+**✅ Status: Completed**
+
+---
+
+# 📅 Week 2 – HR Data Statistical Analysis
+
+## 🎯 Objective
+
+To analyse employee salary data using statistical techniques and identify whether salary differences across gender and departments are statistically significant.
+
+## 🛠️ Tools & Techniques
+
+- Microsoft Excel
+- Excel Data Analysis ToolPak
+- Independent Samples T-Test
+- One-Way ANOVA
+- Tukey HSD Post-Hoc Test
+
+## 🧪 1. Independent Samples T-Test
+
+**Purpose:** To compare the average salaries of male and female employees.
+
+| Metric | Result |
+|---|---:|
+| Male Employees | 1,039 |
+| Female Employees | 917 |
+| Male Average Salary | 44,583.81 |
+| Female Average Salary | 42,982.33 |
+| P-Value | 0.296776427 |
+| Significance Level | 0.05 |
+
+**📌 Finding:** The p-value is greater than 0.05. Therefore, the result is not statistically significant. There is insufficient evidence of a difference in average salaries between male and female employees.
+
+## 📊 2. One-Way ANOVA
+
+**Purpose:** To compare average salaries across six departments.
+
+| Metric | Result |
+|---|---:|
+| Departments Analysed | 6 |
+| Employees Analysed | 1,772 |
+| F-Statistic | 22.19121203 |
+| P-Value | 1.25389E-21 |
+| F-Critical | 2.219164598 |
+| Significance Level | 0.05 |
+
+**📌 Finding:** The p-value is less than 0.05. Therefore, the null hypothesis is rejected. There is a statistically significant salary difference among at least two departments.
+
+*Note: 1,772 employees were included in the ANOVA after excluding records with unknown or blank department values.*
+
+## 🔍 3. Tukey HSD Post-Hoc Test
+
+**Purpose:** To identify which department pairs have statistically significant salary differences.
+
+| Metric | Result |
+|---|---:|
+| Total Comparisons | 15 |
+| Significant Comparisons | 8 |
+| Not Significant Comparisons | 7 |
+| Significance Level | 0.05 |
+
+**📌 Finding:** Out of 15 department comparisons, 8 showed statistically significant differences and 7 did not.
+
+## 💡 Key Learning Outcomes
+
+- Understood statistical hypothesis testing.
+- Compared salaries across gender groups.
+- Analysed salary variations across departments.
+- Applied ANOVA and Tukey HSD techniques.
+- Interpreted p-values and statistical significance.
+- Developed data-driven HR insights.
+
+## 📦 Week 2 Deliverables
+
+1. HR Statistical Analysis Excel Workbook (`.xlsx`)
+2. Week 2 Statistical Analysis Report (`.docx`)
+
+**✅ Status: Completed**
+
+---
+
+## 🧰 Tools & Technologies
+
+- 📗 Microsoft Excel
+- 🧮 Excel Formulas
+- 📊 Data Analysis ToolPak
+- 🧹 Data Cleaning & Validation
+- 📈 Statistical Analysis
+- 🧪 Hypothesis Testing
+
+---
+
+## 📌 Internship Progress
+
+| Week | Task | Status |
+|---|---|---|
+| Week 1 | HR Data Collection & Preparation | ✅ Completed |
+| Week 2 | HR Data Statistical Analysis | ✅ Completed |
+
+---
+
+## 🎓 Overall Learning
+
+This internship project has provided practical experience in HR data preparation, data quality validation, statistical analysis, and interpretation of business insights using Microsoft Excel.
+
+---
+
+**✨ Created as part of the YuvaIntern HR Data Analytics Internship.**
