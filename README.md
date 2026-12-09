@@ -154,13 +154,27 @@ To analyse employee salary data using statistical techniques and identify whethe
 
 ---
 
+### Week 3 – HR Data Visualization & Reporting
+
+Developed an interactive HR Analytics Dashboard using Microsoft Power BI to analyze employee demographics, workforce distribution, salary trends, and attrition patterns.
+
+**Tools:** Power BI | Power Query | Excel
+
+**Key Highlights:**
+- Analyzed 2,000 employee records.
+- Created interactive KPI cards and visualizations.
+- Developed department-wise and attrition analysis.
+- Implemented interactive slicers for dynamic reporting.
+
+📂 **[View Week 3 HR Analytics Project](Week_3_HR_Data_Visualization_and_Reporting/)** 
+
 ## 📌 Internship Progress
 
 | Week | Task | Status |
 |---|---|---|
 | Week 1 | HR Data Collection & Preparation | ✅ Completed |
 | Week 2 | HR Data Statistical Analysis | ✅ Completed |
-
+| Week 3 | HR Data Visualization & Reporting | ✅ Completed|
 ---
 
 ## 🎓 Overall Learning
