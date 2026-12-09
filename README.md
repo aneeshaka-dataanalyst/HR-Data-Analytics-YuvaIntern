@@ -154,7 +154,7 @@ To analyse employee salary data using statistical techniques and identify whethe
 
 ---
 
-### Week 3 – HR Data Visualization & Reporting
+# 📅 Week 3 – HR Data Visualization & Dashboard Reporting
 
 Developed an interactive HR Analytics Dashboard using Microsoft Power BI to analyze employee demographics, workforce distribution, salary trends, and attrition patterns.
 
