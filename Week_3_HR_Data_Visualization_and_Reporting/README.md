@@ -84,7 +84,7 @@ The dashboard includes important HR metrics such as:
 
 Add your final Power BI dashboard screenshot below:
 
-![HR Analytics Dashboard](Dashboard_Screenshots/HR_Analytics_Dasboard.png)
+![HR Analytics Dashboard](Dashboard_Screenshots/HR_Analytics_Dashboard.png)
 
 ## 🔍 Key Insights
 
