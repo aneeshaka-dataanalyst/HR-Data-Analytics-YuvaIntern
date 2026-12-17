@@ -168,13 +168,111 @@ Developed an interactive HR Analytics Dashboard using Microsoft Power BI to anal
 
 📂 **[View Week 3 HR Analytics Project](Week_3_HR_Data_Visualization_and_Reporting/)** 
 
+---
+
+# 📅 Week 4 – HR Metrics & Predictive Analytics
+
+## 🚀 Project Overview
+
+Developed a Machine Learning-based HR Analytics solution to analyze employee attrition patterns and predict employees who may be at risk of leaving the organization.
+
+The project involved data preprocessing, exploratory data analysis, machine learning model development, evaluation, and hyperparameter tuning.
+
+## 🎯 Objectives
+
+- 📊 Analyze employee attrition patterns.
+- 🧹 Prepare and preprocess HR data for machine learning.
+- 🤖 Build classification models to predict employee attrition.
+- ⚖️ Compare different machine learning algorithms.
+- ⚙️ Optimize model performance using GridSearchCV.
+- 📈 Evaluate models using classification metrics and visualizations.
+
+## 🛠️ Tools & Technologies
+
+- 🐍 Python
+- ☁️ Google Colab
+- 🐼 Pandas
+- 🔢 NumPy
+- 📊 Matplotlib
+- 🎨 Seaborn
+- 🤖 Scikit-learn
+- 📗 Microsoft Excel
+
+## 🧠 Machine Learning Models
+
+1. Logistic Regression
+2. Decision Tree Classifier
+3. Tuned Decision Tree Classifier
+
+## 📈 Model Performance Comparison
+
+| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
+|---|---:|---:|---:|---:|---:|
+| Logistic Regression | 53.50% | 17.30% | 49.23% | 25.60% | 0.4890 |
+| Decision Tree | 41.50% | 17.12% | 67.69% | 27.33% | 0.5132 |
+| Tuned Decision Tree | 39.00% | 17.92% | 76.92% | 29.07% | 0.5484 |
+
+## ⚙️ Hyperparameter Tuning
+
+Used GridSearchCV with 5-fold cross-validation to identify the best Decision Tree parameters.
+
+**Best Parameters:**
+- Criterion: Gini
+- Maximum Depth: 6
+- Minimum Samples Leaf: 5
+- Minimum Samples Split: 10
+
+**Best Cross-Validation F1-Score:** 0.2966
+
+## 💡 Key Findings
+
+- Identified employee attrition patterns through exploratory data analysis.
+- Developed and compared three classification models.
+- Improved the Decision Tree model using hyperparameter tuning.
+- Achieved a recall of 76.92% with the tuned Decision Tree.
+- Observed a high number of false-positive predictions, indicating limitations in model reliability.
+
+## 📊 Model Evaluation & Visualizations
+
+- 🔲 Confusion Matrix
+- 📈 ROC Curve Comparison
+- ⭐ Feature Importance
+- 📋 Classification Report
+- ⚖️ Model Performance Comparison
+
+## 📦 Week 4 Deliverables
+
+1. Google Colab Machine Learning Notebook (`.ipynb`)
+2. HR Metrics & Predictive Analytics Report (`.docx`)
+3. Model Performance Comparison (`.csv`)
+4. Confusion Matrix Visualization (`.png`)
+5. ROC Curve Visualization (`.png`)
+6. Feature Importance Visualization (`.png`)
+7. Trained Machine Learning Model (`.pkl`)
+
+**✅ Status: Completed**
+
+---
+
+## 🎓 Week 4 Learning Outcomes
+
+- Understood machine learning classification workflows.
+- Learned data preprocessing using Scikit-learn.
+- Implemented Logistic Regression and Decision Tree models.
+- Evaluated models using classification metrics.
+- Applied hyperparameter tuning using GridSearchCV.
+- Interpreted confusion matrices, ROC curves, and feature importance.
+- Understood the importance of evaluating false positives and false negatives in HR prediction.
+
+
 ## 📌 Internship Progress
 
 | Week | Task | Status |
 |---|---|---|
 | Week 1 | HR Data Collection & Preparation | ✅ Completed |
 | Week 2 | HR Data Statistical Analysis | ✅ Completed |
-| Week 3 | HR Data Visualization & Reporting | ✅ Completed|
+| Week 3 | HR Data Visualization & Reporting | ✅ Completed |
+| Week 4 | HR Metrics & Predictive Analytics | ✅ Completed |
 ---
 
 ## 🎓 Overall Learning
